@@ -1,1 +1,0 @@
-https://github.com/k9mail/k-9/wiki/GitGuide
