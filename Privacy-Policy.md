@@ -41,6 +41,12 @@ I value your trust in providing us your Personal Information, thus we are strivi
 
 This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
 
+**Cloud Plugin**
+
+We also provide Cloud plugin which is optional to install. Once installed, it will ask user to authenticate their Cloud accounts (Google Drive, OneDrive, Box, DropBox). We cannot control the data collected by the third party cloud authentication service (CloudRail in our case). However, once authenticated, our apps do not collect or transfer user's private cloud data to any third party in any way - locally or on any remote server. 
+
+Authenticating cloud account allows full access (read and write) to our app. We are, in no way responsible for any loss of data intentionally or un-intentionally by our app. User takes full responsibility for handling his cloud account and agrees to give full access to our app for correct functioning.
+
 **Children’s Privacy**
 
 These Services do address anyone under the age of 13. Since we never collect any user specific information, there is no restriction on this apps usage on any age group. All information displayed to a user belongs to files present on his device and the content displayed is not the responsibility of Amaze File Manager. I do not knowingly collect personally identifiable information from children under 13\. If you are a parent or guardian and you think that your child has provided us with personal information, please contact us so that I will be able to do necessary actions.
